@@ -82,7 +82,7 @@ async def update_my_profile(
     name: Annotated[str | None, Form(min_length=1, max_length=100)] = None,
     email: Annotated[EmailStr | None, Form()] = None,
     bio: Annotated[str | None, Form(max_length=800)] = None,
-    phone: Annotated[str | None, Form(max_length=30)] = None,
+    phone: Annotated[str | None, Form(max_length=15, pattern=r"^\d+$")] = None,
     password: Annotated[str | None, Form(min_length=8, max_length=128)] = None,
     photo: Annotated[UploadFile | None, File()] = None,
 ):
