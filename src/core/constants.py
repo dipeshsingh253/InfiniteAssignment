@@ -1,0 +1,2 @@
+ENV_DEVELOPMENT = "development"
+
